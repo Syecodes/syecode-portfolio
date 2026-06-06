@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Ofentse Seemise portfolio - Syecode, customer chat support, software development, networking, certifications, and projects." />
+  <title>Ofentse Seemise | Syecodes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://images.unsplash.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Go to home">
+      <span class="brand-mark">SC</span>
+      <span>Syecodes</span>
+    </a>
+
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#work">Work</a>
+      <a href="#education">Education</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#projects">Projects</a>
+      <a href="campus-sync-app/index.html">CampusSync</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="theme-toggle" type="button" aria-label="Switch to light mode" aria-pressed="false">
+        <span class="toggle-icon" aria-hidden="true"></span>
+        <span class="toggle-text">Dark</span>
+      </button>
+
+      <button class="status-pill" type="button" aria-label="Change availability status" data-status="available">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span class="status-text">Available</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home" aria-label="Portfolio introduction">
+      <div class="hero-overlay"></div>
+      <div class="hero-content reveal">
+        <h1>Sye<br />Codes</h1>
+        <p class="eyebrow">Ofentse Seemise - Selftaught coder - Based in PTA & JHB</p>
+        <p class="hero-copy">Self-taught coder and customer support agent experienced with Zendesk, building practical front-end projects and developing strong software skills through real-world problem solving and continuous learning.</p>
+        <div class="hero-actions" aria-label="Primary actions">
+          <a class="button primary" href="#projects">View Projects</a>
+          <a class="button secondary" href="#contact">Contact Me</a>
+          <span class="button secondary disabled" aria-disabled="true">CV Coming Soon</span>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#work" aria-label="Scroll to work section">Scroll</a>
+    </section>
+
+    <section class="section" id="work">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Work</p>
+        <h2>Experience</h2>
+      </div>
+
+      <div class="timeline">
+        <article class="timeline-item reveal">
+          <div class="timeline-logo">CS</div>
+          <div class="timeline-body">
+            <div class="item-meta">
+              <span>Current Role</span>
+              <span>Bryanston</span>
+              <span>Present</span>
+            </div>
+            <h3>Customer Chat Support Agent</h3>
+            <p>Supporting customers through chat-based conversations, using Zendesk to manage queries, track issues, and resolve problems with calm communication and clear documentation.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section split-section" id="education">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Education</p>
+        <h2>Learning Path</h2>
+      </div>
+
+      <div class="line-timeline education-line">
+        <article class="line-item reveal">
+          <div class="line-icon logo-mark">
+            <img src="assets/reitumetse-secondary.jpeg" alt="Reitumetse Secondary School logo" />
+          </div>
+          <div class="line-card">
+            <div class="item-meta">
+              <span>Reitumetse Secondary School</span>
+              <span>2019 - 2021</span>
+            </div>
+            <h3>National Senior Certificate - Diploma Pass</h3>
+            <p>Completed with a strong academic foundation across languages, analytical, commercial, and science-focused subjects.</p>
+            <ul class="inline-tags" aria-label="National Senior Certificate core subjects">
+              <li>Sepedi Home Language</li>
+              <li>English First Additional Language</li>
+              <li>Pure Mathematics</li>
+              <li>Accounting</li>
+              <li>Life Sciences</li>
+              <li>Physical Sciences</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="line-item reveal">
+          <div class="line-icon logo-mark">
+            <img src="assets/orbit-tvet-college.jpeg" alt="Orbit TVET College logo" />
+          </div>
+          <div class="line-card">
+            <div class="item-meta">
+              <span>Orbit TVET College</span>
+              <span>2022 - 2023</span>
+            </div>
+            <h3>Heavy Current in Electrical Engineering</h3>
+            <p>N1 - N3 training that strengthened my technical discipline, systems thinking, and comfort with engineering fundamentals.</p>
+            <ul class="inline-tags" aria-label="Electrical engineering subjects">
+              <li>Electrical Trade Theory</li>
+              <li>Electrotechnology</li>
+              <li>Industrial Electronics</li>
+              <li>Mathematics</li>
+              <li>Engineering Science</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="certifications">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Certifications</p>
+        <h2>Credentials</h2>
+      </div>
+
+      <div class="line-timeline compact-line">
+        <article class="line-item reveal">
+          <div class="line-icon logo-mark cert-logo wide-logo">
+            <img src="assets/fnb-app-academy-2025.jpeg" alt="FNB App Academy 2025 logo" />
+          </div>
+          <div class="line-card">
+            <div class="item-meta">
+              <span>FNB App Academy</span>
+              <span>2025</span>
+              <span class="cert-state complete">Completed</span>
+            </div>
+            <h3>FNB App Academy 2025</h3>
+            <p>Completed training focused on digital skills, app thinking, and building confidence toward a tech career.</p>
+          </div>
+        </article>
+
+        <article class="line-item reveal">
+          <div class="line-icon logo-mark cert-logo">
+            <img src="assets/cisco-logo.png" alt="Cisco logo" />
+          </div>
+          <div class="line-card">
+            <div class="item-meta">
+              <span>Cisco</span>
+              <span>Current</span>
+              <span class="cert-state progress">In Progress</span>
+            </div>
+            <h3>Cisco Networking Basics</h3>
+            <p>Learning networking fundamentals, device communication, IP concepts, and troubleshooting basics.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section tech-section" id="skills">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Tech</p>
+        <h2>Stack</h2>
+      </div>
+
+      <div class="line-timeline stack-line">
+        <article class="line-item reveal">
+          <div class="line-icon logo-mark tech-logo">
+            <img src="assets/frontend-code-icon.png" alt="Front-end development icon" />
+          </div>
+          <div class="line-card">
+            <div class="item-meta">
+              <span>Interface Building</span>
+              <span>Front-End</span>
+            </div>
+          <h3>Front-End</h3>
+          <ul class="chip-list">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>Responsive Design</li>
+          </ul>
+          </div>
+        </article>
+
+        <article class="line-item reveal">
+          <div class="line-icon logo-mark tech-logo blue-icon">
+            <img src="assets/support-headset.png" alt="Customer support headset icon" />
+          </div>
+          <div class="line-card">
+            <div class="item-meta">
+              <span>Customer Support</span>
+              <span>Zendesk</span>
+            </div>
+          <h3>Support</h3>
+          <ul class="chip-list">
+            <li>Customer Care</li>
+            <li>Zendesk</li>
+            <li>Documentation</li>
+            <li>Troubleshooting</li>
+            <li>Clear Communication</li>
+          </ul>
+          </div>
+        </article>
+
+        <article class="line-item reveal">
+          <div class="line-icon logo-mark tech-logo blue-icon">
+            <img src="assets/networking-icon.png" alt="Networking icon" />
+          </div>
+          <div class="line-card">
+            <div class="item-meta">
+              <span>Cisco Learning Path</span>
+              <span>Networking</span>
+            </div>
+          <h3>Networking</h3>
+          <ul class="chip-list">
+            <li>Cisco Basics</li>
+            <li>Connectivity</li>
+            <li>IP Concepts</li>
+            <li>Diagnostics</li>
+          </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projects">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Projects</p>
+        <h2>Creations</h2>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card reveal featured-project">
+          <img src="https://images.unsplash.com/photo-1523580846011-d3a5bc25702b?auto=format&fit=crop&w=1200&q=80" alt="Students studying together on a campus lawn" />
+          <div class="project-content">
+            <p class="project-kicker">Product Prototype</p>
+            <h3>CampusSync Varsity MVP</h3>
+            <p>An offline-first student and lecturer dashboard for attendance, QR check-ins, student numbers, group allocation, and sync queues.</p>
+            <ul class="inline-tags" aria-label="Project technologies">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+              <li>LocalStorage</li>
+            </ul>
+            <a class="project-link" href="campus-sync-app/index.html">Open App</a>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <img src="https://images.unsplash.com/photo-1565514020179-026b92b84bb6?auto=format&fit=crop&w=1200&q=80" alt="Person using a mobile banking interface" />
+          <div class="project-content">
+            <p class="project-kicker">Fintech Concept</p>
+            <h3>Banking App</h3>
+            <p>A planned personal finance app concept for balances, transfers, savings goals, and simple transaction tracking.</p>
+            <ul class="inline-tags" aria-label="Project technologies">
+              <li>Coming Soon</li>
+              <li>UI Design</li>
+              <li>JavaScript</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="contact-inner reveal">
+        <p class="eyebrow">Contact</p>
+        <h2>Based in PTA & JHB, building useful tools from real support problems.</h2>
+        <div class="contact-actions">
+          <a class="button primary" href="mailto:ofentseseemise25@gmail.com">Email</a>
+          <a class="button secondary" href="https://github.com/Syecodes" target="_blank" rel="noreferrer">GitHub</a>
+          <span class="button secondary disabled" aria-disabled="true">CV Coming Soon</span>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
